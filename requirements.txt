@@ -1,0 +1,5 @@
+datasets
+sentence-transformers
+chromadb
+langchain-text-splitters
+scikit-learn
